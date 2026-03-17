@@ -18,5 +18,22 @@ fetch -q -o /scripts/gateway.php https://raw.githubusercontent.com/lndgoncalves/
 Diagnostics > command Prompt
 executar o comando abaixo
 fetch -q -o - https://raw.githubusercontent.com/lndgoncalves/zabbix-pfsense-gateway/master/auto-config.sh | sh
+## Requirements
 
+- pfSense 2.6+
+- Zabbix Server 6+
+
+## Installation
+
+1. Clone repository
+2. Copy script to pfSense
+3. Give permission:
+
+chmod +x script.sh
+
+## Example output
+
+Gateway WAN: UP
+Latency: 10ms
+Packet loss: 0%
 
